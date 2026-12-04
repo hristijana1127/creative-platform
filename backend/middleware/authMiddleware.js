@@ -11,7 +11,7 @@ module.exports = async function(req, res, next){
     try{
         const token = authHeader.split(' ')[1];
        
-
+        
         console.log("Token being verified:", token);
         console.log("Secret key being used:", process.env.JWT_SECRET);
     
