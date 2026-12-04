@@ -12,9 +12,12 @@ import {
 
 const SearchBar = ({
   placeholder = "Search...",
+  initialValue ="",
   onSearch,
   onChange,
   width = "100%",
+  children,
+    ...props
 }) => {
   const [value, setValue] = useState("");
 
